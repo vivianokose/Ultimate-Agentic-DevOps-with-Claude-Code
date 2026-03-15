@@ -1,0 +1,12 @@
+# Claude Code local settings and state files (contains sensitive information, do not commit to version control)
+.claude/settings.local.json
+
+# windows
+*.DS_Store
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/.terraform.lock.hcl
+terraform/tfplan
